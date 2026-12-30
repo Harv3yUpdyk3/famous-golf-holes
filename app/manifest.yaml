@@ -1,0 +1,14 @@
+---
+id: famous-golf-holes
+name: Famous Golf Holes
+summary: Flyovers of famous holes
+desc: Fly over 18 of the most famous golf holes in the world, from the island green at Sawgrass to the Road Hole, drawn from real course maps with par and yardage.
+author: Will
+fileName: famous_golf_holes.star
+packageName: famousgolfholes
+recommendedInterval: 5
+category: sports
+tags:
+  - golf
+published: '2026-12-30T00:00:00Z'
+updated: '2026-12-30T00:00:00Z'
