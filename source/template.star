@@ -34,20 +34,41 @@ HOLES = [
 #HOLES#
 ]
 
-def main(config):
-    choice = config.get("hole", "rotate")
-    count = int(config.get("count", "1"))
-    holes = [h for h in HOLES if h["id"] == choice]
-    if not holes:
-        pool = HOLES
-        if choice == "par3":
-            pool = [h for h in HOLES if h["par"] == 3]
-        elif choice == "long":
-            pool = [h for h in HOLES if h["par"] > 3]
+GROUPS = [
+    ("rotate", "All 18 holes"),
+    ("par3", "Par 3s"),
+    ("long", "Par 4s and 5s"),
+    ("usa", "United States"),
+    ("uk", "Scotland and Northern Ireland"),
+]
 
-        # Move on to the next holes every five minutes
-        start = time.now().unix // 300 * count
-        holes = [pool[(start + i) % len(pool)] for i in range(min(count, len(pool)))]
+def in_group(h, group):
+    if group == "par3":
+        return h["par"] == 3
+    if group == "long":
+        return h["par"] > 3
+    if group == "uk":
+        return h["place"] in ("SCOTLAND", "N. IRELAND")
+    if group == "usa":
+        return h["place"] not in ("SCOTLAND", "N. IRELAND", "FRANCE", "AUSTRALIA")
+
+    # Versions before the checkboxes saved a single hole here
+    return h["id"] == group
+
+def chosen(config):
+    # A group plays its holes plus any checked ones. With all 18 as the group,
+    # checking holes narrows it to just those.
+    group = config.get("hole", "rotate")
+    picked = [h for h in HOLES if config.bool("pick_" + h["id"], False) or (group != "rotate" and in_group(h, group))]
+    return picked or HOLES
+
+def main(config):
+    count = int(config.get("count", "1"))
+    pool = chosen(config)
+
+    # Move on to the next holes every five minutes
+    start = time.now().unix // 300 * count
+    holes = [pool[(start + i) % len(pool)] for i in range(min(count, len(pool)))]
 
     frames = []
     for h in holes:
@@ -165,24 +186,16 @@ def panel(h, tick, left):
     ] + text)
 
 def get_schema():
-    options = [
-        schema.Option(display = "All 18, taking turns", value = "rotate"),
-        schema.Option(display = "Par 3s, taking turns", value = "par3"),
-        schema.Option(display = "Par 4s and 5s, taking turns", value = "long"),
-    ] + [
-        schema.Option(display = "%s, hole %d" % (h["title"], h["hole"]), value = h["id"])
-        for h in HOLES
-    ]
     return schema.Schema(
         version = "1",
         fields = [
             schema.Dropdown(
                 id = "hole",
                 name = "Holes",
-                desc = "Rotate through the holes, or pick a favourite",
+                desc = "Pick a group, then check any extra holes below. To play only the holes you check, leave this on All 18 holes.",
                 icon = "golfBallTee",
                 default = "rotate",
-                options = options,
+                options = [schema.Option(display = name, value = value) for value, name in GROUPS],
             ),
             schema.Dropdown(
                 id = "count",
@@ -195,5 +208,14 @@ def get_schema():
                     schema.Option(display = "2 holes, if they fit", value = "2"),
                 ],
             ),
+        ] + [
+            schema.Toggle(
+                id = "pick_" + h["id"],
+                name = "%s, hole %d" % (h["title"], h["hole"]),
+                desc = "Par %d, %d yards" % (h["par"], h["yards"]),
+                icon = "golfBallTee",
+                default = False,
+            )
+            for h in sorted(HOLES, key = lambda h: h["title"])
         ],
     )

@@ -11,8 +11,10 @@ The hole shapes come from real course maps, and the ball flies from tee to pin.
 2. Upload it as a custom app on your Tronbyt server.
 3. Add **Famous Golf Holes** to your display. No account, key or internet feed is needed.
 
-Settings: rotate through all 18, only the par 3s or only the longer holes, or
-pick one favorite; and one or two holes per turn. Made for 64x32 displays.
+Settings: choose a group (all 18, par 3s, par 4s and 5s, United States, or
+Scotland and Northern Ireland) and check any extra holes to add them. To play only
+your favorites, leave the group on **All 18 holes** and check just those. You can
+also show one or two holes per turn. Made for 64x32 displays.
 
 ## The holes
 
