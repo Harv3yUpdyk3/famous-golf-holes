@@ -29,7 +29,7 @@ MAP_H = 32
 
 # id, hole, course, nickname, place, par, yards,
 # image (base64 PNG), width, height, ball path in pixels, water pixels that glint,
-# whole-hole map shown first on longer holes ("" if none)
+# whole-hole map shown first
 HOLES = [
     {
         "id": "sawgrass17",
@@ -40,12 +40,12 @@ HOLES = [
         "place": "FLORIDA",
         "par": 3,
         "yards": 141,
-        "w": 24,
-        "h": 32,
-        "path": [[12.0, 28.0], [12.0, 6]],
-        "water": [[22, 24], [21, 23], [15, 6], [10, 17], [16, 24], [20, 23], [15, 18], [11, 23], [7, 9], [7, 17], [22, 4], [19, 22], [23, 11], [22, 20], [10, 25], [11, 17], [14, 25], [16, 11], [20, 1], [13, 14], [10, 2], [19, 2], [17, 22], [14, 7], [10, 13], [16, 6], [10, 10], [9, 19], [12, 19], [8, 7]],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAGFBMVEX////Y/9Cl8HAvnkQcb+DoIioKNRIFIAkFDt1HAAAAu0lEQVR42lWPzY3CUAyEPw/kuIpz4B5RAbuVhCaojxYoIBIVRFQA5ozI24PzA748fW/Go7GdmGeQwAEcYxREPw5D8APC+L3CQIAoUHPhRirY/c14mxQi85RPO4Mvf1sA9rOteS4dRJQPyDpsEtJWWhDUH7aSSjbgK+B1XsFYFSvVe4F1Y7Jd12i+63Qz+HSm9i0KnDPQooNoohP9n4HEo+HVE8UJQewqwAKEE8euouTZbnXVAbigEI4bxD97ATjcvq5tKgAAAABJRU5ErkJggg==",
-        "map": "",
+        "w": 27,
+        "h": 74,
+        "path": [[13.0, 70.0], [13.0, 18]],
+        "water": [[21, 42], [13, 53], [18, 11], [0, 39], [6, 47], [25, 39], [14, 56], [15, 56], [20, 48], [23, 11], [17, 56], [24, 45], [6, 14], [22, 39], [1, 44], [4, 12], [26, 52], [22, 31], [22, 41], [14, 62], [7, 20], [18, 14], [18, 51], [4, 48], [13, 60], [24, 24], [17, 27], [10, 23], [15, 26], [22, 24], [13, 9], [20, 12], [9, 42], [5, 38], [14, 29], [12, 56], [20, 10], [6, 63], [18, 32], [5, 61]],
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABsAAABKBAMAAAC4KDI0AAAAG1BMVEX////Y/9D/6K2l8HAvnkQcb+DoIioKNRIFIAkAo9fhAAABYElEQVR42o2TPVLjQBCFv2mBvERuEULA7G68AQcArqKMlIyzwFm4wlZtQEaV0RY5blfx68JqAo1tjYoynuzr1+9Nz0gTLlmv8CYASkgFQcFwIOAI1tUVDyBBu9aAuqq4WeUTmAbDrNg74OWe6XSmAX0W/tIAtI1jCPzrstr/gBxXf1L2AigOeXr90fGs+hBYeBqpdQTQ1E2DAHg7SenSlRfHTToCBAfaFWIshxGy9TUWEAEkpvrOWo1wdpp71/siUR5S1H6WILbFvivUHGc5jnPMkmPmFZXHvmjD5L43aHHYw9luNlU7GLLZ6iZXGDepxV1fbqXImz3H+SAqbkreuz3qJw+HnA+8cfsTfYe6UbX+J8u1zBuzZgGB/SX+hFAxOgE5KAHed+D91+T3FaN6bOm/vbkBd1NDargGmGswRUbLIBtjiNeUiakQyvOL7vFX3ft1q4HSpjhCIJQ11KpB+QQYhWi/owdiPQAAAABJRU5ErkJggg==",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAGFBMVEX////Y/9Cl8HAvnkQcb+DoIioKNRIFIAkFDt1HAAAAu0lEQVR42lWPzY3CUAyEPw/kuIpz4B5RAbuVhCaojxYoIBIVRFQA5ozI24PzA748fW/Go7GdmGeQwAEcYxREPw5D8APC+L3CQIAoUHPhRirY/c14mxQi85RPO4Mvf1sA9rOteS4dRJQPyDpsEtJWWhDUH7aSSjbgK+B1XsFYFSvVe4F1Y7Jd12i+63Qz+HSm9i0KnDPQooNoohP9n4HEo+HVE8UJQewqwAKEE8euouTZbnXVAbigEI4bxD97ATjcvq5tKgAAAABJRU5ErkJggg==",
     },
     {
         "id": "pebble7",
@@ -56,12 +56,12 @@ HOLES = [
         "place": "CALIFORNIA",
         "par": 3,
         "yards": 106,
-        "w": 24,
-        "h": 32,
-        "path": [[12.0, 28.0], [12.0, 6]],
-        "water": [[1, 1], [13, 31], [16, 9], [19, 10], [20, 13], [22, 12], [22, 18], [21, 5], [19, 30], [17, 22], [16, 20], [0, 0], [21, 28], [20, 26], [17, 7], [21, 24], [19, 29], [20, 19], [22, 10], [16, 14], [20, 24]],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAALVBMVEX/////6K3Y/9Cl8HB9fX0cb+AjaS/oIipuX0tfWjxXSjoXWSsPRx0KNRIFIAlY3zB2AAABEklEQVR42j3QMUtbcRiF8V/eexOM6XDTbrrkE4hIHdrJpVuhFySu6gcQHDMqOLiZVQqSXSjZs3TqJvgFhCB0vv8lKtZ4OyQ6PpzDw+E0+jQ3etNYH5Njo7XpPkPItls/mtu7ENlWtl9/TqaI8rWUxl/1EH/7KvGyc4c4rKvkGIgq8W34xS2iArMxBGgPywU8DUxm5b8FnDgt+A2x0h6KzgTkx5coUrwJHuuGDuTtOkGCuEjoKiAS1MsEumm5jYF9S3gaOHksFrXsfuUs/360E3+QnyPVPkHcPI+0H94FzxrTve4mIhvxSpUh1rQYrb7V+qWDByXy5l45gY/IzTpcF/Mri+O7hZ+9ORqT1odi/usG/AeaYE92st3nVQAAAABJRU5ErkJggg==",
-        "map": "",
+        "w": 26,
+        "h": 68,
+        "path": [[13.0, 64.0], [13.0, 18]],
+        "water": [[20, 42], [23, 52], [22, 26], [13, 1], [24, 25], [25, 12], [3, 0], [22, 44], [15, 0], [21, 49], [24, 55], [25, 30], [21, 34], [25, 21], [25, 37], [23, 30], [23, 22], [25, 38], [25, 33], [25, 48], [1, 4], [25, 43], [23, 20], [23, 31]],
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAABEBAMAAABt4Dh6AAAAJ1BMVEX////Y/9D/6K2l8HB9fX0vnkQcb+BuX0tXSjoPRx3oIioKNRIFIAk+PZ6SAAAB3ElEQVR42nXTMY8URxAF4K+LMWsReHskB2S3BonYEuRcYPJLkMUfIESTHSEZugQmQELOcEqEU/4D4hySoPkDeHslJLNimSaY2bt14I76Vb3qrnr9Oj10sML/o4ZfNlW7TjVv/glRpFxauSyFnGvd1DWp5Ghr+eGkJnVT5ZCbu5/v3c2Wksifj6Xc/HZPW1M4zr69b9U7t4k7+PD0fSGflKCMvXGQyl81EkO32P47VEtR/WTR9Z5SNJzj0XVyO4aPePtKp6yHZsRucHbr2hExzMMMdZcO5uvbUeDshSsepDXBFq7qUhH04GVdTrp0VmyVCfWOPaASdLqrD3FOsDjFYlLwzQm2Pans1e1xhPh688bUS8qEaqVjUdFINVbD6VQS8zVkhJT5FZtCeF7kcvF+iRJYTnV5in9C2JbcWk3HxAllDXXuLOUEhWaOkmZPZEh1RiVPLe0nSow/75mbOlIQbyjV3HZwJqUDn/XLepmznUYoxP379AfM323rf/05XNZ1nsGGYJxUd7xnfrVXEJ0nVtKEhsW7L4+zurr0RCEExn0gX+QGqU7Mj0iq9iJXNWmT/pjRlSO7v9ONUzzm2p/qu2ZxSU3l8I9V0c3bV9JuOed+fC0514C3pS278+I7IKKngga/qdoAAAAASUVORK5CYII=",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAALVBMVEX/////6K3Y/9Cl8HB9fX0cb+AjaS/oIipuX0tfWjxXSjoXWSsPRx0KNRIFIAlY3zB2AAABEklEQVR42j3QMUtbcRiF8V/eexOM6XDTbrrkE4hIHdrJpVuhFySu6gcQHDMqOLiZVQqSXSjZs3TqJvgFhCB0vv8lKtZ4OyQ6PpzDw+E0+jQ3etNYH5Njo7XpPkPItls/mtu7ENlWtl9/TqaI8rWUxl/1EH/7KvGyc4c4rKvkGIgq8W34xS2iArMxBGgPywU8DUxm5b8FnDgt+A2x0h6KzgTkx5coUrwJHuuGDuTtOkGCuEjoKiAS1MsEumm5jYF9S3gaOHksFrXsfuUs/360E3+QnyPVPkHcPI+0H94FzxrTve4mIhvxSpUh1rQYrb7V+qWDByXy5l45gY/IzTpcF/Mri+O7hZ+9ORqT1odi/usG/AeaYE92st3nVQAAAABJRU5ErkJggg==",
     },
     {
         "id": "standrews17",
@@ -88,12 +88,12 @@ HOLES = [
         "place": "CALIFORNIA",
         "par": 3,
         "yards": 233,
-        "w": 26,
-        "h": 46,
-        "path": [[13.0, 42.0], [13.0, 8]],
-        "water": [[18, 42], [21, 38], [24, 16], [25, 42], [19, 22], [13, 35], [23, 20], [7, 31], [25, 28], [6, 4], [15, 30], [21, 40], [25, 20], [2, 0], [9, 32], [9, 30], [13, 36], [18, 22], [19, 31], [23, 32], [20, 28], [24, 20], [19, 33], [23, 27], [22, 19], [20, 25], [14, 35], [16, 21], [5, 5], [15, 34], [12, 29], [8, 36], [16, 20], [25, 30], [17, 25], [16, 37], [15, 38], [23, 21]],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAuBAMAAADEjxRGAAAAJFBMVEX/////6K3Y/9Cl8HAvnkQcb+DoIipuX0tXSjoPRx0KNRIFIAnp+8oWAAABbklEQVR42k3QsW7TUBTG8f+51xEsrc8tZaXGjB3q0oUFdeoeBq88A2PZOnblCTqwtQO8ABIPQEpRh2wmGyqi+DpLIqL4dHCCM/70nfNJ50jJYEg64dmP+wl+n3bxKILFMTgABZKs6FTJ/BTz0/yFA5jA/B0F5gCLj18xg25S+PfrFkHFAQcC38/x0dxR5mmhPVMKknzPRY9v+XP7Wlw99To7gw83IaZ+vv98Z/f325OR1nNxXF3UH0dyHSLUDhZXsE0drAkOgHNSolrd6TORresq+BygHAtjuOuytLuqdQCDpelfAJ8D3mT2c30DqLX812IX7cUnjRuiebJSOYQ3xzEDSJCnJenXsARIBiqBEXUFkAz5pg1U3Z4sFVsBpxNpwgo4MButQEJj6wScWKCXBeuVULORKbKhiGW9wtHmZG2HO73ANUXfIjDNy3zdwsvCnx72n/DHpADIJRqxptq6AZwAvOfAZYBcds9TviD6AMMqfVCOQJhiAAAAAElFTkSuQmCC",
-        "map": "",
+        "w": 27,
+        "h": 92,
+        "path": [[13.0, 88.0], [13.0, 18]],
+        "water": [[25, 40], [18, 61], [13, 81], [20, 40], [7, 63], [26, 47], [15, 78], [12, 76], [11, 59], [21, 43], [5, 66], [13, 74], [24, 34], [14, 74], [22, 71], [7, 72], [18, 67], [23, 73], [0, 13], [17, 76], [1, 68], [23, 71], [26, 66], [25, 33], [0, 12], [13, 71], [26, 91], [24, 78], [18, 47], [8, 68], [3, 66], [11, 62], [20, 90], [6, 63], [26, 36], [25, 91], [23, 40], [24, 77], [4, 81], [22, 47]],
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABsAAABcBAMAAABtp9OyAAAAJFBMVEX////Y/9D/6K2l8HAvnkQcb+DoIipuX0tXSjoPRx0KNRIFIAlqpmANAAACY0lEQVR42tWUu3JcRRCGv+6drVUCp0dUEa9FQLqSCMgIiMiWgNyPIJModchGqHgCYhSghCLyI6xq/QCyjl0UBJQ9faQCvCXtaYIzq0tCTmdf9WWm++8Z+QlpHArsBn+rUYkgt8mpxGYl7xOEAyBiHSqVsEsaNKhm+y5oKxX96nAPfUdmDdBhggYyZbFY0+Mx09fLS5/ACRig20osWiBtEIfJ0ZoAFCvw7RRYuJFGYH7mp2MQ0HD8ptzu/XnE947u51rqVzBS4SN+hiVw5CjbS3IMKM0UB5iTsZQLwAhZTH7gLy3WYkN0KSvN3p0AjFn7xrXw6RrAOLYVatvKO3kjJPT5RHL5+Gs7p9lJn5XP3/wyh3wb4PqqvDn76oTd29dkSJwyPpnkeBmEo6ewBs4bELMETGCDk6N7nwB4JjEIlQCO7QKxcFsrcIN31hQBvx+sFPo2AYg1LoGshlzOw6RQVRjzBR4imwHn5og0tAMKK6EIw7ljlgRW+po7BTOnrfgOE7d+W7nBY5g1CW5+yxSkrUhfBIaFUuBsv7H84R1y9UTq6g0NanB97xU6u/cSGwtm94iL6R3yMoozreeO9cCWnSugc5g3vJCgB9L4G57wYlgJUGTXl9kzuQVS5naVw1zeAqQLxzwk+qEjkXDhg1XNdYPoK6FRqK0PwQ3dxZ1QiS5e3RFqzQNCOX9AjPJD6pVH9v/A6WPU/wyW2SOMq4eYJD65OJCSN6vBC4ddfLl3fQCgh1iJ667+acoMmP1+NMsDjoqN/nlOFRQO4Q+43KqPxQ4/Di9KDdz47q3ZVt94iiTvpsC/Ghf9DDWi3/8AAAAASUVORK5CYII=",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAJFBMVEX/////6K3Y/9Cl8HAvnkQcb+DoIipuX0tXSjoPRx0KNRIFIAnp+8oWAAABEUlEQVR42kWOwUoCURiFv/vfEXJhXqVtaANRSw16gbZt2vgCQav20dJ6nETxCYL2BdLembFFBGFzR4gMmflbONriwPk4h8MxPehh6j4fgQBj6jETsALkGhMV0BKgMBAKYUMApstb3w1JBcDLd18dyAlgyO8sxtnT5tmvHb4/H3fiqt35PFj8PB3dv0UsA1aDynlxM8uNugBYjauJB5fZEOD6w0RZVQWAfWoUOOldAJmbwPRLGgBJCpAEtIFmDoDggdGiBFe54tIBYB500ZpPimSdoI+z3QSAAKnpfO0Ro1B6RKFgA6XKGg23BTW2+1+rp3G4hYy9zuFr+QBAdbhZw/S1XSbOeJe6F09kBmrUeQBqf8YBYmF764ePAAAAAElFTkSuQmCC",
     },
     {
         "id": "troon8",
@@ -104,12 +104,12 @@ HOLES = [
         "place": "SCOTLAND",
         "par": 3,
         "yards": 123,
-        "w": 24,
-        "h": 32,
-        "path": [[12.0, 28.0], [12.0, 7]],
+        "w": 26,
+        "h": 66,
+        "path": [[13.0, 62.0], [13.0, 18]],
         "water": [],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAJFBMVEX////Y/9D/6K2l8HAvnkRfWjwjaS8XWSsKNRLoIioFIAkEGAqExhR6AAAA4UlEQVR42iXPsY0TARAF0Od/K9BlHDmr0VbgElwSdRCRk1EHAQkVXL6MtgGcniWPCa6AF7zTN2uTebo/rplBjfuZcJTG60lS04q6nzvTkR+/quOcTbld//w0rzL24naTeqQ50L+nLZj6dH7hy0TRD44cn6NZ8jK1TiLKRaa302LqXWZ/SnS4MO4ZmWwgYbbZCZNiZzFIFzaXS5Fq9PahmqXJrLtWsjEa1Z3m7Tu0yggRyRHm+esY60ywqoqOUE2vaoSOLtq2YDhGpsMmb8NYl6y7+ej9MKKox18dvVL63+PqPycScMLfF0eDAAAAAElFTkSuQmCC",
-        "map": "",
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAABCBAMAAAC7udtnAAAAG1BMVEX////Y/9D/6K2l8HAvnkQKNRLoIioFIAkEGAo8NLs2AAABiElEQVR42k3S3W3dRhCG4YefWICc2wTEhAUERtKCWzDcXEpJC4GBFEAPTgE5pwGNckFK0V4tsLPvfj+7fLM1GfzxfR03DPL4LdeuGKJAp/x4SqTUGOaxfLUfLsxTaImN5DWMmb3VbHICj2gtZDoGJjLZh2CPyRzK4Agjr9/v2EV4ud8f93IIe+6Pl9/9g5jjBR4vUYEHf/Nvye59defw5un19Nc8GR6ieXZqkWCBojKlfIL50ckt7Xic1Mxsi1o+PVPC7QxQEybPYGctt1kuMUn3XEy2K+tztlddbyGxuno5L9paqXM0e5/BYkmO/X3OxJG3EiMyRv+KSTKw9/n6SMpRn/mpV0bTGOuFq/SwUpnWGax1u83bL/D08zKwLK/yul6Sh0yipJz1THRtTW+G5Jc/+93dOn3FzpxJ0n2jpFdXqrrCFyb/FxZmalMdalJ06y2qa+uLtXz1YeV0V3ERFD3GXlE6TewjWo3UOPTybT5SplT5671c/eHMrn0hp84DSQ1bTqczTfo/yta2jJz8NdwAAAAASUVORK5CYII=",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAJFBMVEX////Y/9D/6K2l8HAvnkRfWjwjaS8XWSsKNRLoIioFIAkEGAqExhR6AAAA4UlEQVR42iXPsY0TARAF0Od/K9BlHDmr0VbgElwSdRCRk1EHAQkVXL6MtgGcniWPCa6AF7zTN2uTebo/rplBjfuZcJTG60lS04q6nzvTkR+/quOcTbld//w0rzL24naTeqQ50L+nLZj6dH7hy0TRD44cn6NZ8jK1TiLKRaa302LqXWZ/SnS4MO4ZmWwgYbbZCZNiZzFIFzaXS5Fq9PahmqXJrLtWsjEa1Z3m7Tu0yggRyRHm+esY60ywqoqOUE2vaoSOLtq2YDhGpsMmb8NYl6y7+ej9MKKox18dvVL63+PqPycScMLfF0eDAAAAAElFTkSuQmCC",
     },
     {
         "id": "oakmont3",
@@ -124,7 +124,7 @@ HOLES = [
         "h": 129,
         "path": [[13.0, 125.0], [13.5, 59.2], [13.0, 8]],
         "water": [],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABsAAACBBAMAAADDB9xDAAAAIVBMVEX/////6K3Y/9Cl8HAvnkQjaS8XWSsKNRLoIioFIAkEGAobzC/VAAADmUlEQVR42k2VvasdVRTFf7PmvCFYyDzSJA8cN1PYWHjNJY2FVQrLkEbR5mLg/Qu2DwT/AQvlovKIZZoUFpaCTZoLF0X8QIbtKCSFMVP5cfXusTgz92aKYc7H3uestddeU7wH5grMxeKRACegN6KoEyLsE+BW24EI+BnAAhBqMAB3GKQABzCDWoEb7G/jblsE+FcA4CPKXzwAKOZhOc3KmKdaRpKjHUBSZyWCqAAIfESCcOC1S/gFxbSZHQKhqFYAlQUkwjydgq2cwyHga2NEwtf3FlBxYQUJjAC2F5WgfGcYbr4aj9HJhy/qqnqIxmBvu8yGZTxeGSjwzEa10ohooAX4Bg9EDx3AgpiomxAhFIZeyEyIWigDPFEEKAfmww0ZZgA33OmQ425Ag2iHI0AFXcbrgMKMel4tA3qRZvqhjyM5QRv5KtPTIbb648heYBqJY/VcDPNyuBBqAVhfQpggAtiDYS7CBbACHGUeoLpwMwRZZdbjIJBDvmJvYvfxemKOxhMs95OSrEew2QLs1uYN5fL58uzLa6Qv+Hox7IVtNkCseNcg4Uu2sK/OAyHYbAC23OvDEp8vybn+Djyx31ACi/UKkSgXbIFddVmtULHPsS+9zUqWdkvYAj9dXiE8sZm0Xr11uaL87cbZ2eNr8OSNT8s7vxenwN0tnDzkA7+eysVMc+VQnALvPwBuNq6/0hL2DtC4OeXTR48e3/kBeI66flLcgn0JsDTnenEKLJle/6Ql7HPFAkgbuPJy5k5BWsK3uYBtJ9Lm0J6d9aQJEJj3HFflBOh8xWqSDiCq80lYLqGpnoQ1EUcVgee+9zzq5XpGdREWHBoF07OpFh4RlkR/yIWriTgmRz7dWVgrS7PCLRxck+hwx0BIi4kMN6SgBG6Hgp4UBMt9CQH2vWQYJQ5Gx8EIhcNCuGHQzmzI5dBhGW8QtBgebpNldTMHksJCKN9fEeYEkS1Y4BgY9JRTd4s+QxGtQSjMYETqXNCAQ4EaCLU9Du0C9Yjw2V8UNJnswAYEriZD+rXOHerQZvo1mUZH+CtT34eBTEU9aK5peEAtI/j3PhglkFxzvXKWaLATDBaMQ8L8sFjUwpEfFCNkDcSsPYXnH8okapmDtTAAKZuMwwIYssncnvbWmlHYlNmwrIxxYCg+msphVxnqP7P/cB+HegrMccM4HDxWDHUxot0lu7UIqxlqEnTisxqghvLHu0/H1797k+EMxv/+BxoIiYI99bVNAAAAAElFTkSuQmCC",
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABsAAACBBAMAAADDB9xDAAAAIVBMVEX/////6K3Y/9Cl8HAvnkQjaS8XWSsKNRLoIioFIAkEGAobzC/VAAADmElEQVR42k2UvaskVRDFf336vmYxkH5ssvvAtujAxMBxh00MjDYwXBZE0WRwYf8F0wXBf8BAGVQea7jJBgaGgonJwKCIH0hTtsLbwHU78mN0qg1u98y7QcO9dW91nVOnTvEumCswF4sLAU5Ab0RRJ0TYx8CttgMR8DOABSDUYOxfxx0GKcABzKBW4AY8xN22CPAvAcBHxKVVzNtyOpAxH7WMJEc7gKTOSgRRARD4iAThwCvn8AuK6TI7BEJRrQAqC0iEeToFWzkcy/C1MSLh6wcLqLhvBQmMALb3K0H59jDcfDkeo5MPntdV9RCNwd52mQ2DR4BXBgo8s1GtNCIaaAG+wQPRQwewICbqJkQIhaHnMhOiFsoATxQByg/zzw0ZZgA33OmQ425Ag2iHI0AFXcbrgMKMeo6WAb1IM/3Qx5GcoI1cyrQ6xFZ/HNkLTCNx7J6LYQ6HC6EWgPU5hAkigD0Y5iJcACvAUeYBqvtuhgADsB4HgRxyib2J3UfriTkaT7DcT0qyHsFmC7BbmzeUy2fLsy+ukT7nq8WwF7bZALHiHYOEL9nCvroXCMFmA7DlQR+W+GxJzvV34In9hhJYrFeIRLlgC+yq82qFin1++8JbrGRpt4Qt8NP5FcITm0nr1ZvnK8rfbpydPb4GT177pLzze3EK3N3Cyde879dTuZhprhyKU+C9R8DNxvVXWsLeARo3p3x6cfH4zg/AM9T1k+IW7EuApTnXi1NgyfT5Jy1hnzsWQNrAlRczdwrSEr7NDWw7kTaH8eysJ02AwLznGJUToHsrVpN0AFHdm4TlEpr6SVgTcdkKPM+9510v1yXVRVhwGBRMl1MtPCIsif6QC1cTcclm5FPNwlpZmhVu4eCaRIc7BkJaTGS4IQUlcDsU9KQgWO5LCLDvJcMocTA6DkYoHBbCDYN2ZkMuhw7LeIOgxfBwmyyrmzmQFBZCuX5FmBNEtmCBY2DQU07TLfoMRbQGoTCDEalzQQMOBWog1PY4tAvUI8Jnf1HQZLIDGxC4mgzp1zpPqEOb6ddkGh3hL01zHwYyFfWguafhAbWM4N+HYJRAcs39ylmiwU4wWDAOCfNDsKiFIz8oRsgaiFl7CufRsd0hc7AWBiBlk3FYAEM2mdvT3VozCpsyG5aVMQ4MxYdTO+wqQ/1n9h8e4lBPD/O7YRwOHiuGuhjR7pzdWoTVDDUJOvFpDVBD+ePdp+Or373BcAbjf/8DVkSJgr7RThQAAAAASUVORK5CYII=",
         "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAHlBMVEX/////6K2l8HAvnkQcb+AKNRIEJAzoIioFIAkEGAqytKEzAAAA9UlEQVR42i3QMW4TQRQA0Df/O1IqvFYkKiIiOoqVNvgCKXIWzsORXNFZGokLUNJ5XCL8MzQpX/va9zlktYenZbYg08ai2Rkcz88PGPE5Zf27MO3zY5l/3n5+vb/et6hMm9rPRYWq7DHaFYHSPkEPYHda1Ns7EuN3OEoep/nhS2RXnGh332KF01NDi450wxBqUzAXkbobtCEq2ewmRJb8AeaM1VavL4lDi751yTNzxtY3q8c+tRZdZr/DxQzOq7K1wxTo2I/ZWhxlprwubYw4W6vUMsYyd1m/srJZOESx4jIQSb/91RbsWHUW71V4MZm70nnFWNp/t25i1SPSEYMAAAAASUVORK5CYII=",
     },
     {
@@ -153,11 +153,11 @@ HOLES = [
         "par": 3,
         "yards": 163,
         "w": 26,
-        "h": 37,
-        "path": [[13.0, 33.0], [13.0, 8]],
-        "water": [[1, 35], [0, 36]],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAlCAMAAABruAmEAAAAOVBMVEX////Y/9Cl8HD/6K3JzNbywU5fqOiKj6B9fX0vnkTgVk9aYHIcb+AjaS8PRx3oIioKNRIFIAkEGAqZckdcAAABiklEQVR42l3T27LbMAgFUCfmIkPqgv//Y7tBUnpav2Qmy2wQSo57PpFC5GRO936OJUrETErO5P9Qqsj6htz5ByXe1p1jrP1WNoUoWlzX1eYu/WURJvAseU9UlkURbBag9/v4XaaC9ARFhBNFNJ1FplwFR4JMDHSCZiSjc4wDkmISM3GRbUIgJ+jcpII8EBKVvarO87pmM9BYRAyq8efZjLIJ5oJe8ZcEISNRlaiyKo6WSHW0Hk8HMvOmOmaYIu/p4c0tfj7qm8KN6yOzIbGCHM8kMVrvl2awYIqnFpWi3G+vohAfsyrTiWfFiiQFJaoyiP8bg0d2IEhlJmGTNb0w8va5JFezusNUa/p8PoFfyjcse6dolUUf57moF54+pz5VdYOoVr2pGvgkmNoMvEGJROMnm5At1uO9Xj1gmi5CL9GSXL3wg+3AXyDxXm/3Qvlw+ZI7barhB/F3wl5vFtWgY5A968g3bnmNEU1iPUaRkKzAJmJa1H+p7x1XnlRgNt2Ee4214YF7QE0+fwCXMS5uITf8/wAAAABJRU5ErkJggg==",
-        "map": "",
+        "h": 76,
+        "path": [[13.0, 72.0], [13.0, 18]],
+        "water": [],
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAABMBAMAAACBs7oXAAAALVBMVEX////Y/9Cl8HD/6K3JzNbywU5fqOiKj6AvnkRaYHLgVk/oIioPRx0KNRIFIAldLiThAAADLklEQVR42jWRTW9UZRiGr/c570wr05nzHqmNiREGq26QztAP4lfsCHRjlJkWMSQGnejGP+HCP6D/oM7ChQkoIyREqcgUiQsjzSESYlpCD7QaPwrznjnTUufruJjx2V25k/tK7kfdJTZxQP8EV9nQG5B2w0yAMraf2TiAOMwCiBADxKEBYsECX658qzzIqjuW9qehMz8ylAe1FbQCez2VWPvgUREd8FkjM7f2XDv+rmiFf49+2Lg6jRe5n6D5YoveyCLm1hvVWK1evnhiw6Bf3rSXd6W9fGbdtCqdZM2XvFx91mm2Ki2+f3+99LN+Yi/ZFr2pj3WpeUAerixTAdqdifVI3/gjA/CRwekWpFG2lCE+RffmFZk/XyIJVOi6RSfaaaW+3lV0p+799Zu8l7UkAOilPfn1/vFEqb+KMynrZaAMoNNfSaYewCVI0nG0jKlsod0uJ1PVxGRafsn4wKUyxFsFmW8GOgGU6GxWdXA/SwFIlDpPHZJnXv3/CYmLt+QsJTQA7V5OTslN08/UQk3MXaMGWFVONNx5iSM+MGuH9L7ck2ABbaZCnbswlCcB+nX8rL52Zg/GHofso7W86OhzFeJ5HjLnS/dKNo4Bwt6NF+TphgUFxHa2omeiMYOqA8najK7hW0DFtNY9eeXhvEHhgjNZdxzbKezC8K5pNm/reGEsBKyyhlBO/vCNi8FA08ROMnrsRROyi9m5vSMPUgVwAdvzN6R4tAYYoHesp0d7Bgu4we65UX02PI1XhwAVtWW86FNXALr9jmw8PliF7tiabBEoXDDo+qYcPu/FngU5MPJWW3JmVkFzOra9qqOdBtSbBabTP+n9Ujk5KIkab67og+eG8gM2MzpZHEYBEEcTetV/29gUgF4RMWXXwhJg9t6RY3XfeNtzS4yEfk5XFrBAaUm5+6fEyfhQYLukHrwW6e7iaRSwHcc/Whl3DW4NKLGnq/8O7UA+Ojmunz+00/fVOr1YVq/5FlLVFDa6LlHaw/y+/e4FEitFmQhyypbYdmnXFyV/oooBMCorevnekbjfqmYO69Hcn32BdSpdOaizUGMEk87vE+35kKJG2Pgn+A8/qU5kBat+LwAAAABJRU5ErkJggg==",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAMAAAA/gEgKAAAAPFBMVEX////Y/9Cl8HD/6K3JzNbywU5fqOiKj6B9fX0vnkQcb+DgVk9fWjxaYHIjaS8PRx3oIioKNRIFIAkEGAoblIXcAAABSklEQVR42lWS0XaEMAhEUyXESNkU/P9/7QB2u/IQz+EyAwm2VWG+HmGtvm5xCk57gMgP0k7qD2BmkR/Sh5alHa3yJqRzm4tJy+INtM9taz9T5F9h5lBwgDm71IwAlkG671vbphY4Crgb84Rkm0QFrj8FLPZ97vuI5u4Abtlj9DUj0spCkUZuA4kAQrgtWpQCwWoWgHoUHheAp0I7KuYyoig73JvdPdhSK5rgulo52RjZLC2jxRvAO6U8SnAD9841xSD/BOkdZKmWIppnqeY0a8WqDgx1tfM8c9ycBvvickpw5qLMvhAxdoG1gngf5gHwPT5BKHwBaMe1r2heq3URDyu8MsdMULwgwSqJs4cRH6kAeJ0nNgOLAK4Q+K0AWNhHgOhVAoAzgHO/AWcaF/yO/Ko3iotypmOqAqKSjyzdb0XmsedOIowfOOsRv1v5KK4g74eUAAAAAElFTkSuQmCC",
     },
     {
         "id": "portrush16",
@@ -169,11 +169,11 @@ HOLES = [
         "par": 3,
         "yards": 236,
         "w": 26,
-        "h": 47,
-        "path": [[13.0, 43.0], [13.0, 8]],
+        "h": 91,
+        "path": [[13.0, 87.0], [13.0, 18]],
         "water": [],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAvBAMAAAAP08fjAAAAJ1BMVEX////Y/9D/6K2l8HAvnkR9fX0jaS8XWSsKNRLoIiobKhAGDAQFIAmhOYAlAAABaklEQVR42lXQsWpUQRjF8d/M/TAGm7ulIBJDKklnYbPFEPYBtBAsfAgfwkI7H8HeIjZ2GkfY0vURwgYsbGSTRhMY91rczaoDUxz+33znnEkvi8riQVGjRalY7JRKi/SE7vfOIWXexMNm0R1i3uTuSDz7yezuqSPdLNqp9vH9jdi7kAt8+vHUWj/JWonGGxLdgW/txK98/96ETEMXIEPhUU7XKtJtIyug2euRq39OLkHZvJDnjapIkFsJXmwm05cP4OisR7evLHE2uTn61WA0kAnjRQ7TFtFGFU3Vtqwoxh7oDixhsnvdqJRtTjO1KsvzUdXAvGxYa6K0k2H7E636r7utA7GW+90x2ei9aSu2oeXQaAyrDStYs1qd5/i73zCyV2IJebWaVl5P15ssx2XmqjpdVBnHb5/vRDG0r7k3nLtlWgfkxPCuXY1786ynoKREt58uL9PjO5ble0oR0+H4AlHTRJ76nPpKU/gDpNx76Pt+X0MAAAAASUVORK5CYII=",
-        "map": "",
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAABbBAMAAACfYIg0AAAAJ1BMVEX////Y/9D/6K2l8HAvnkR9fX0jaS8XWSsKNRLoIiobKhAGDAQFIAmhOYAlAAACUklEQVR42k2TsWoVYRCFv392IEEL78XGSi6SwjKQIoWrDOEWPkB8BWu7NBa3TAohhQ/iA2xgkC1sAnmCsELASrKV5OLcXYv/3zW32rOzZ87MOXPTueHA28vjwFQd0PpLFeBSG2jsOERBHQi7qiDUBFjb1Q0YdSNgze6GT+o4qtFeX3NEAJbOuYYj8q9a/voPTKA6LgCXw6PDMAVDQSqgDaMl1ihA1J9R0wYBiM14H4Rl5OPvj72ZI2YKPeAY6Ryasd9V6RROxGiKNHTVQXTwMEp6giwEB6hyXbBpLlYI6/z4ItfaDUCqEVBoSXCqDCQh2LBcWgQgqHm2bsVCCJ/VEchb8b2gKG8SUirBChBipi2QTM95IOCAhRRUBiWBQqgp00Y475nYGhCY3gJoAK05rwBElTLqAiQwZjeyXjuh9SObkCYwIueBQOszUYz60ZeOoyikyYWaJvMUwB9NXZwpyGbbEMCMsMJT2gBfZb3wAIMx62FoO0y8datReAINmdeXnmj+UyBWisI430SbxxFvDbTGoEcsXJnkqwMYoNN3P0n7ghkY4SU/R70YI9rqtAEoAbi6lFQUAh1IIEZE5LsqvsxdqtcDDHA3LtjuS21zr/G+Ouiss5d3Q/Usu6S4RtmBaCBAu9xTQclJCRrbizB8mLtdorG+zRdibC+Dpsv36bAFPbldyZxyNAxSo3vT9Xr1/OHP7s0PbKDDBOApewGYpzNgCbBuGKUHjAulUZKMfMO31IAh9H9hD1cLRRg/YPA1nEYFepxsaQiMKOBlMwjOgLqNf16n7aNCirBdAAAAAElFTkSuQmCC",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAJ1BMVEX////Y/9D/6K2l8HAvnkR9fX0jaS8XWSsKNRLoIiobKhAGDAQFIAmhOYAlAAABCElEQVR42kXQsUpcURjE8d85+8maVNcykGrZwkJwYSHVKqdIkcdJlyIvkMLCB1I4ha2wkMLOSKrAhnhJp57cm+Im2s2fmWFg0pei8ufrRzWCiu2nC1qmELNKjOFya3W9bhC2a9v1+1bz22/5ZF6sNid1sYo+6lFVPj9KqZNvFBf2cudJHEUN6nfImlZSTROYZp+B3L3Ah/9OQQMpPxeQS1AmHbPlwJ30huE4B0UUqLlRbeq/DtShJ5kdDhDdvvEw/xShDHAVYzRqhpbtRHE63vcEWj23MPbygfveg1tIZ3a8nvv1e7nJrXXjbkrLRRLz86JTZ8s4/dEfvLt7tU/WrtLi5YNWpgX+AjaWVx15BmwqAAAAAElFTkSuQmCC",
     },
     {
         "id": "harbour18",
@@ -201,11 +201,11 @@ HOLES = [
         "par": 3,
         "yards": 223,
         "w": 26,
-        "h": 47,
-        "path": [[13.0, 43.0], [13.0, 8]],
-        "water": [[12, 25], [9, 33], [5, 31], [10, 26], [7, 29], [3, 38], [9, 25], [8, 29], [15, 15], [12, 16], [9, 28], [15, 12], [17, 7], [14, 10], [9, 29], [5, 37], [8, 36], [8, 23], [13, 18], [10, 31], [2, 35], [12, 34], [13, 11]],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAvBAMAAAAP08fjAAAAJ1BMVEX/////6K3ZwIrY/9Cl8HAvnkQcb+BfWjwjaS8XWSsKNRLoIioFIAlywWuwAAABTUlEQVR42k3QsWpUYRAF4G+HH8VGVysLWYbrC0TsZREfImUKwTZd2u2iXZ4jtZXVfQNtbZZhbYUsgrDC+q/F3Zicag7nMOfMzK5v+o8TyCIOBEMqGUH1tCazemw5qVQ2FcINSo5d13g5VH6MOcRT2/Xi+88zI+IrNlxBxqv5PH+fI6iwmdejQ6PLofmL5TZRwms+eIYMQbiazVFdpO4zyBSVEqjK2TXsR9pZCZFhxL5C08sRPSKS/ZFmdIzQ6JG3xiUVNQyTMYKI9SS2vjCEoR+tZR19Pc1vyV0QUxi1inAPsdBHtEg7cYyLXlOD/71Ohf0IbzKKMHq/JGqxI16wSaYKUZqCWk3RnTbFxrTzjB1iJEYbt5ov2mUfVmjLsS39+WYN7cE7ceniztkvHk5LRIfzT3caWB3ZYXt3LdsbPJ9YenLg4vjGMvPrcZ6Cf7o4fJi/jiUQAAAAAElFTkSuQmCC",
-        "map": "",
+        "h": 90,
+        "path": [[13.0, 86.0], [13.0, 18]],
+        "water": [[9, 53], [7, 42], [16, 40], [6, 53], [10, 56], [5, 40], [13, 51], [25, 33], [23, 32], [17, 42], [22, 32], [19, 19], [7, 41], [15, 52], [9, 36], [2, 48], [15, 50], [17, 53], [12, 26], [23, 21], [17, 26], [4, 52], [14, 52], [9, 34], [19, 48], [8, 58], [2, 56], [15, 47], [14, 45], [23, 20], [9, 38], [9, 43], [17, 50], [20, 16], [21, 43], [21, 36], [11, 59], [12, 32], [19, 15], [3, 58]],
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAABaBAMAAABUPFuRAAAAJ1BMVEX////Y/9D/6K3ZwIql8HAvnkQcb+DoIipfWjwjaS8XWSsKNRIFIAlRtHIQAAAB+0lEQVR42nWUPW4UQRCFv6rtsfASTDUSnAFnK3EHUtuBiTeC1Edw6JCUiJXIIBnOgbiGZeFgahJAO0hF0D2zsxZ01E/1897rqRq5XW0AMAdRNmQDECwUrMfAwxxdATggDgqehwwEiAJ99BgIoYLV3BCRb858RN2AShGKm+GGEYKCO+L42BlqYATQjR9JLsB+59mABO3ArgcYUcLbdfx55ZQYvq98XQKxgO8KkAy/W09ikhvXp2dFjiiDsSeVmObwD5uq/Fz7atQAFEOAXLrg707PeGYApsCvahBX5P1KcuVTi08bZEKLZyl183HNANspswdOugK+KmznUCi8eDtWNKrh0jEz2KKpMjBbJ9HKjwUaoltkLk6jxBf+HbtQG5cMC0eN6UEIeFrkXZLigAJ9OoOToy5xxHdhSyS+QM2xsnikc4EuHntgNbE3L/l/HZCPUK+LlnLINHIsv6bjeriHka7soQMabHDU/Pms2tSp7ocj9ihIJgc2KBZliZAhEi5AE9V7bicxZKV/KGWeCa3PbFjPfepG4NxgANMRaOy1E9i1AlzeVeHpCogydr9RMeGENSICKe62wA6CG9QA1kKUmVjvYBdgAgmzz9J6WRIFJ/xN+asojvGTLdyUHfNqsMyuCUg8AZRgaCFKnUO4IXIz7YrsiRZAw4WA3T3AXz8SsIvi5qRYAAAAAElFTkSuQmCC",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAKlBMVEX////Y/9D/6K2l8HDZwIovnkQcb+BfWjwjaS8XWSsKNRLoIioFIAkEJAyIROK7AAAA9klEQVR42jXOMYoUURRG4W/uvAnMegEil2oQTBR0Ax1MMpmJuSbuwNzYVdRCDAYXIBMYGRSXBuMxEYbq8ZXBa+PD/59z8fHa/fIG0UWzuWLKToTsL9NCZnRFpXKsi5+/v9/vx0So3eV0+vAtEdxZ+mnt/G13Xkf/TMmKkP1h9x4lusr9nkRDnVCsEdLVDmmOroKBIlN/CrFqJXrRdIJnbsEsJuCQK7Go/3shp6GbCcf+yHgPvW7HMcFju9b7IDImh5wRaV4XWWfC19NxhVbT4fmftzegWdriyci4fBebfPXp19mT2wgSga1efDkXKNsgGcQPNSP8AzZMXt6gOuEpAAAAAElFTkSuQmCC",
     },
     {
         "id": "whistling17",
@@ -217,11 +217,11 @@ HOLES = [
         "par": 3,
         "yards": 223,
         "w": 26,
-        "h": 46,
-        "path": [[13.0, 42.0], [13.0, 8]],
-        "water": [[3, 4], [5, 8], [0, 42], [5, 12], [2, 19], [0, 43], [4, 31], [4, 2], [3, 21], [3, 0], [1, 35], [5, 25], [1, 9], [5, 7], [0, 38], [0, 27], [2, 29], [6, 10], [4, 12], [5, 28], [5, 26], [0, 5]],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAuBAMAAADEjxRGAAAAJ1BMVEX/////6K3Y/9Cl8HAvnkQcb+BfWjwXWSsPRx0KNRLoIioFIAkEGApjhUQCAAABdUlEQVR42j3RP2sUYRAG8N/OreRIkeSsUh2vJ1YhH0EQK0tB7FNZiiBIQJQ1hYSAYKd26ezEj2ElaW1k0EYLw2KRbKHvWuxh+cw88/xhmvts3ESoJQNW0UWt0myPdmu8XSm9wCjOlVWeCTTlWXT52b6Ab08/DEY3zgLqx8u3yP0Ad70+3OnrpLLLeGw0C1QvZ3+GxuQQP061OmHaHbhXThf7fYtHdywuclOOAXM+qZpFwOEmc5RAf/wEimyxo3t8hRQtdMMlqC3i0Pvvf5tYTh3wq+lq5tohFwMEzoeTF3RrlC6G3rBGcdzZ3lREYGneNct5qrM9rrrV6ks/MQuhTxGTiuWSrtb1LvO/ZhYl4vhofZeibJ1Wq5Y2ydondZ26VoxT6lCm4fSHyAil6SfmMmIL2xPK5avdo3Rt7f5FPheTSsG8U8eWSDYO4HpQldWo78gg5NeT5p1ODR6WFaOhK1O/6s3Og7mccqZsFhTBWVgpP39L/wAKyo3u/pFh4wAAAABJRU5ErkJggg==",
-        "map": "",
+        "h": 88,
+        "path": [[13.0, 84.0], [13.0, 18]],
+        "water": [[0, 5], [0, 22]],
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAABYBAMAAAAZ9PqaAAAAJ1BMVEX/////6K3Y/9Cl8HAvnkRfWjwcb+AXWSsPRx0KNRLoIioFIAkEGAo2lLBzAAACtElEQVR42jWTMW8dVRCFv3veKtwmYZ8JyNV68gqEoMBVKgpH8DvQVoHSokCvvDLNo6F/UGBR5S9EAuEuFWBRWQi9TLYCpMhrkKyrxJql2GS60UjnjGa+kx4+/AU4OOetMG+YjCGeQeCI5ARKy1FIoMEI7DAIQXReEQ6IiT+hhMtuEMEtSoFuaCQgVo+mPRxCt6Ds/CqwACEVJrBZJYIyst8DCIAfxQlcrhb3D/49+ODJ329/dXZU/xJ74ZeMGWASYGfUJdQWETgApaRZ5Qi+/oIixEhJwE9r61jcf6N+dOfXSS8/eznm2a9dcBMVBLncA/iZkoQKfgSQ1ycNUTcAPNjvsyZyBdLdw0xpEmD/cPeB14x6KhcpkbGKJiilbSnmjxBkCtwcy1xKcGoN5F1PaAT/HDjTBnSbMvsFSFgpFZiAEAMUAzAQoVocPpZjgshwRCBzCVFoPiGiJz124yJfsoRpoZa+BxJM/3XCqoq1wNU3Ek7QMzG1dSf28w8U2ssrKyZcO0Ratl5cEIUvAQqk7X6f12yO9655fyfLlAxELp/SOFALbwKQHnvNtZT3fr+jqBIZyH6bgLRVrIFcxlYhMNi8wiN9F3aRQYG5KSBjhOG4wGFY4dhKDYBihz0dYkY5gIEAdUaAceOwahzABgBcAvAA4FoAMiy1UNQBMcjvtSKn7WrH65Jsh2FzF3Lh5pqfJAKcAEZHCGTQPQVkHXRunE8C4SY3X7UEyGesZxsxZ9RIGPNdTK72cDAZIA9oh87lOCGMq86RCQz9NuJryQM84sX31BxChuCUwzmNTjDB8DqNqxXQ5VoazNmR6P3VTIieEU4k6Cx4h4lNNDHIJZ7PW6+iI+I5MArtcDR9e8rhtkPCCIA/OJaCAV7QA/21oANIvItK2prDNKYPz0ltgwOLJc9SO9r/GEczlKqpv5oAAAAASUVORK5CYII=",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAJ1BMVEX/////6K3Y/9Cl8HAvnkQcb+BfWjwXWSsPRx0KNRLoIioFIAkEGApjhUQCAAAA80lEQVR42j2QsUrEQBCGv0yWu23EcFYihuVaXyKIr2ArESxslSusNHZ2tldYiM9x7+CVVjJgIVZGC4mFE4vdvfLjn+8fZopjYPH8VbE6CgLQlyBnKwRg9lNh2jwIgHkCTBoB4OZiZF07B9DvfRD+NDp009N1SYSX9oBRyIlfVpbhdnJefmbAd7azH8ED1G8pcYcEDRGGwuaQnWF2omyWXgMEB+CvfIegDoA7gqalDtCwKcBoJcSzmTueTDWCGq9pTKgN+giGCmyTnHAfKL+zw4Bt5epWoUgFv49L0g9MaOkMcQC1Ti8xTIAGeDcYBUCFXYTwD5AuSdzJXgAVAAAAAElFTkSuQmCC",
     },
     {
         "id": "nberwick15",
@@ -233,11 +233,11 @@ HOLES = [
         "par": 3,
         "yards": 189,
         "w": 26,
-        "h": 41,
-        "path": [[13.0, 37.0], [13.0, 8]],
+        "h": 75,
+        "path": [[13.0, 71.0], [13.0, 18]],
         "water": [],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAAApBAMAAADZiiT+AAAALVBMVEX////Y/9Cl8HD/6K3ZwIovnkR9fX2aWkhfWjwjaS8XWSsPRx3oIioKNRIFIAl+Hbp6AAABQ0lEQVR42k3QwWpTURDG8d+ZewkBAz1xIa70Un2AaH2APkWXEhTEpUtXEnwMV8WV+BRdFyp5AJX7Ak0OpWgIJMfFTYuzG+ab//fNpO8pO07jv65q0orjvOo9I2nak/QL+qdI7VV6mfdL1WxJK6z6L6M3MjVkvd3luVu09myX+/eO2IUC5sopgW4043cuhJqCsCkIKm8ZG7rk8YJNnwmOPBidzL4pBBfqR3xqCHZ8xedhjz0wE+gfDp11kJQ5Ok0O95W9avsOo9djuUhDlm68WZSUa7wYROOFWkQlHWLQWqfpPSigRycNlJsnh1GN7k6gyiHfeadU2iZNZwcdYdaAJVI73U2zH+xJNdY3tewHm7oNnp8WuO6350G5HSjXBJOf/dnZAAryCnM0ghL4A+/iAx4NYWhJJv9dVCsXJPrDzyaXTJN/JZZmgCEuL4EAAAAASUVORK5CYII=",
-        "map": "",
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAABLBAMAAACctoqvAAAAIVBMVEX////Y/9D/6K2l8HAvnkR9fX0XWSsPRx3oIioKNRIFIAl0EXK/AAAB0klEQVR42m3SPW4cRxAF4K9rhgYUCOy9wWoFOBFgjCAod+DUABPlCn0LK9QVrIi5kk0c6ggkFspJji/gbQIOBK522sH8YAC7o37o6nqvXr30R3p+YHiEph1642k6N20PzX37c/ZFS2w3x1f/ZIX2ZaXc2xWIS8P9HX2G9u+xy/AoEXPLB5fEbredcOlEmu42CH04H3DUiPNwfz6cbw5bdDHVnSWawKEei31FQPH9l5M8oeXM6LO/yoi6DDebVWVxk0TQJA32VeTt0qMXJZDhimCnWzOcmgQnIkn2Y/EgqvpWl5PzxVhZTk3K+NwHmqv9/I9U/QoX77RJHb6CQyceqruZrovCoq0EmkVJ5NXoKdJms4Aa9VhiUl3XLnXEoKa5jRbVm9OfV/N885q2QlK5uDrtEer0cpq93o4TpNSullD/s5U5FF4Qk7WwSa1hrro8iuJ24i5ya6f/aRqoBLYHyHXF7nGzZq/H8W2kyIhFzEHObaaMLRXx2pI04phNUntCmY0YCOlyVtqnmJtgqJHrMmG9jd/SkvNSw+/ntRPf1r58eNb7tOzsk7una354z1Fbh//J9dM1RJ7YnsiizPm4RuRmyWrSlvUqgvLjCiU+vh9B/hcUdZg1ldxBqgAAAABJRU5ErkJggg==",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgBAMAAAD6cKULAAAAMFBMVEX////Y/9Cl8HD/6K3ZwIovnkR9fX2aWkhfWjwjaS8cb+AXWSsPRx3oIioKNRIFIAlLUl7nAAABEElEQVR42i3QrW4VURiF4Wd/e6BBtN2lqSKEoRiCmgSNqMCfSziXUIeuIcH1ErgEboCklvCTcSgOkyBwdB8BrTmzK4Zl35W8Kyt9rqmI9xdfpl6QT/t53fR0/fGfDXMiv+p8zMPB6BBiUuZPb8+2A1cBxtvDbCeo9hgToicMj+eGQOktiWR28ytfWkirjww3EyIz1t6DNBCtMONJ3ghVyeBUHBXaOclLcX1ltvf7fPGcqVwuntL8VxDVBnqJ0JuQtJ1IS6WlknWt6+9B29rk76vbF65tC8+DpyyLjuOfh2Z8866GUp9NaCOxrn54vWJHWCv8xRtBqSesKKWj2udDq9u2nLg/SuWn7j6MDsrXdHQHWC1Y38wwrI8AAAAASUVORK5CYII=",
     },
     {
         "id": "riviera10",
@@ -265,11 +265,11 @@ HOLES = [
         "par": 3,
         "yards": 248,
         "w": 26,
-        "h": 50,
-        "path": [[13.0, 46.0], [13.0, 8]],
-        "water": [[0, 46], [8, 42], [1, 37], [0, 23], [5, 32], [2, 42], [1, 16], [5, 37], [6, 21], [7, 49], [4, 35], [3, 30], [0, 27], [3, 44], [2, 35], [1, 40], [11, 26], [11, 30], [9, 33], [9, 43], [6, 48], [0, 16], [8, 31], [9, 44], [9, 41], [3, 42], [0, 17], [7, 48], [9, 39], [4, 22], [5, 46], [6, 24], [0, 25]],
-        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAyCAMAAAB1azunAAAAM1BMVEX////Y/9D/6K2l8HDZwIp9fX0vnkQcb+BuX0tXSjojaS8XWSvoIionRhoPRx0KNRIFIAkY0qm9AAABO0lEQVR42p3T27KDIAwFUBSERE6C//+1J9yiIL6UaWdqlztGLgbpOA5mJqY25Dcl+RgBKtJJbzIHlEtS07sMYr2mR8mWAtAy3ntqHuN5GuxlfBlVWOQ00OLyt7Xmz9fQmYmUrJB9UntWS9laMReM0mG3XWJ235tFNoAt5/dcUnskNiIIGsvt62wEROwv4P1IAaC3wgvCDwpKYjxS71Gnn5WKOufuSecHBTdQsU6TDSSGY+ymR6P0bCML6kzPBRGeLzGmIH+XVIv+Qtql0DVR6Msju34mvA/AKwXAGdOK8spwWqSwVORlh1UWhKChF+En1f7WqVIwyZaPcabc+nXFcvTmRwmlVM/Xut4HpSXJLCUZvGijEpdp5JkKvDcbbZsIuhch8rYx3wfDDNNHspKujaEg5A3sdAyEEG5x/2DVMnnglJ0bAAAAAElFTkSuQmCC",
-        "map": "",
+        "h": 95,
+        "path": [[13.0, 91.0], [13.0, 18]],
+        "water": [[16, 57], [12, 67], [9, 60], [12, 56], [8, 51], [15, 57], [11, 84], [8, 55], [6, 79], [10, 49], [0, 75], [9, 84], [11, 56], [14, 69], [4, 81], [12, 68], [9, 58], [2, 83], [1, 67], [1, 65], [2, 87], [3, 51], [10, 48], [13, 76], [13, 61], [9, 75], [4, 77], [2, 58], [0, 86], [9, 50], [3, 59], [8, 76], [7, 79], [12, 51], [5, 52], [5, 44], [9, 67], [9, 76], [12, 69], [13, 57]],
+        "image": "iVBORw0KGgoAAAANSUhEUgAAABoAAABfBAMAAAAE8coiAAAALVBMVEX////Y/9Cl8HD/6K3ZwIp9fX0vnkQcb+BuX0tXSjroIionRhoPRx0KNRIFIAmcuFeyAAACCUlEQVR42l2UsW7UQBCGv5lzTkLR4TUtzQEvcAUPcBI8QCoaCo6ngAfgAdJSIUSXKhJlUtwDIOSC9pRrkUI8VqSgXJIbivXaa9x9+md2Zv7ZtbxdiRM/CfKj6alCqUIHOJoEAFMaOlFADZMkoeD0mRpiDBBABdyqADiuAOy+BgSQ87I9AabvWgd12SUVlO7EnQNyJidwTrE8OAIFuGf/KdYDWAPru0TAx07rhrifVqCwYgkUNSFG1ij8NVC4eSji6IICjx4APmNBwXfHS1h+wUWB1bdfXZ0CuJnyGo7AFPCj4+QEgE+B074zyzV8lRMjjSmsADnrloUb0mluAK5bbuO2AIo/v9d8AKwEtCKL1Ys1HPcVHGJmrLcYVZ+Me1mMaMJBnfX5cjmrB5pjs4EkYHUisaZilmiOIG1y0MC6GRTaIFcuSdtfkK5CXA/t2DPZZuTR4J4eb4c8jDLL89Jyskm+BwPp8+JV7rWwH22s/GkDVQQf8hoC1pOE5xKGPCMMkT6+BUEGUtq8T56MIi1kJCNfSv6baHAisBg5kUcGY7hnWICBwjWkV4xYfOFZ7cz5AMz76nMZNIk/iKIvV4X4coBykp8iIFBqcpMS2SZtQWDfKEgFDWp+QQHIsxdvXs292XxXmHN9w3u4urxVaOEp+GW9pgAXOD20+hAKEIfDZmP33b/nwXwjsoZ/D3yptoME6ugAAAAASUVORK5CYII=",
+        "map": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAMAAAA/gEgKAAAAOVBMVEX////Y/9D/6K2l8HDZwIp9fX0vnkQcb+CaWkhuX0sjaS8XWSvoIipXSjonRhoPRx0KNRIEJAwFIAlg6rgBAAAA5klEQVR42nWRAZOEIAiFvTSNOHjt/v8fe0Laads60zS+D5AHoQgRiajquupwQqky0bY2GQMQoXUFMALmYPE1GkOw6RysjpBf8ynuzA5Ets3lHMNv/e+7EVgGeUKOMWQHzPrSQN6VtbvEsHit+lVQ1VL8kbzEPPiQqpfiKcgdwHyUC+gFKmlAzo4HNw3Uk5LOs/on30Dz/wRIP7pqvXWQ7oC+gEKPb7hP4BloBzwDOTcM8A2QA/gG75XefK5wAqI4TN+Bu0G8YfGfzo+jD36c1Y8e9DhEqKTU1zJPN6WLTMDW2MlscCB/dt0fPrXq+XQAAAAASUVORK5CYII=",
     },
     {
         "id": "rmelbourne6",
@@ -394,7 +394,7 @@ def shots(h):
     done = 0
     for i, leg in enumerate(legs):
         a, b = path[i], path[i + 1]
-        flight = int(clamp(leg * 0.4, 12, 20))
+        flight = int(clamp(leg * 0.4, 12, 26))
         peak = clamp(leg / 7, 2, 5)
         roll = 4
         for f in range(1, flight + roll + 1):
@@ -417,9 +417,9 @@ def hole_frames(h):
     frames = []
 
     if h["map"]:
-        # Longer holes open with the whole hole, then fly down it
+        # Open with the whole hole, then fly down it
         whole = at(MAP_X, 0, render.Image(src = base64.decode(h["map"])))
-        for i in range(16):
+        for i in range(14):
             frames.append(render.Stack(children = [whole, panel(h, i, None)]))
 
     trail = []
@@ -433,9 +433,12 @@ def hole_frames(h):
     return frames
 
 def scene(h, picture, x, y, height, trail, tick, left):
+    # Settle with the green in the middle of the view
+    near = 1 - clamp(left / h["yards"] * 2, 0, 1) if h["par"] == 3 else 0
+
     # The camera follows the ball, looking a little ahead of it
     cam_x = int(clamp(x - MAP_W // 2 + 0.5, 0, h["w"] - MAP_W))
-    cam_y = int(clamp(y - 22 + 0.5, 0, h["h"] - MAP_H))
+    cam_y = int(clamp(y - 22 + 6 * near + 0.5, 0, h["h"] - MAP_H))
     children = [
         render.Padding(pad = (MAP_X - cam_x, -cam_y, 0, 0), child = picture),
     ]

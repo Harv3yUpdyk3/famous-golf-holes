@@ -29,7 +29,7 @@ MAP_H = 32
 
 # id, hole, course, nickname, place, par, yards,
 # image (base64 PNG), width, height, ball path in pixels, water pixels that glint,
-# whole-hole map shown first on longer holes ("" if none)
+# whole-hole map shown first
 HOLES = [
 #HOLES#
 ]
@@ -107,7 +107,7 @@ def shots(h):
     done = 0
     for i, leg in enumerate(legs):
         a, b = path[i], path[i + 1]
-        flight = int(clamp(leg * 0.4, 12, 20))
+        flight = int(clamp(leg * 0.4, 12, 26))
         peak = clamp(leg / 7, 2, 5)
         roll = 4
         for f in range(1, flight + roll + 1):
@@ -130,9 +130,9 @@ def hole_frames(h):
     frames = []
 
     if h["map"]:
-        # Longer holes open with the whole hole, then fly down it
+        # Open with the whole hole, then fly down it
         whole = at(MAP_X, 0, render.Image(src = base64.decode(h["map"])))
-        for i in range(16):
+        for i in range(14):
             frames.append(render.Stack(children = [whole, panel(h, i, None)]))
 
     trail = []
@@ -146,9 +146,12 @@ def hole_frames(h):
     return frames
 
 def scene(h, picture, x, y, height, trail, tick, left):
+    # Settle with the green in the middle of the view
+    near = 1 - clamp(left / h["yards"] * 2, 0, 1) if h["par"] == 3 else 0
+
     # The camera follows the ball, looking a little ahead of it
     cam_x = int(clamp(x - MAP_W // 2 + 0.5, 0, h["w"] - MAP_W))
-    cam_y = int(clamp(y - 22 + 0.5, 0, h["h"] - MAP_H))
+    cam_y = int(clamp(y - 22 + 6 * near + 0.5, 0, h["h"] - MAP_H))
     children = [
         render.Padding(pad = (MAP_X - cam_x, -cam_y, 0, 0), child = picture),
     ]

@@ -71,7 +71,7 @@ def raster(h,L,F,tee,pin,s,w,hh,tx,ty,seed,ss=8):
   def X(x,y,z=None):
     a,b=x-tee[0],y-tee[1];return ((tx+(a*uy-b*ux)/s)*ss,(ty-(a*ux+b*uy)/s)*ss)
   im=Image.new('L',(w*ss,hh*ss),0);d=ImageDraw.Draw(im)
-  small=s>9
+  small=s>9 and h['par']>3
   def fill(g,v):
     for p in getattr(g,'geoms',[g]):
       if p.geom_type!='Polygon':continue
@@ -112,34 +112,41 @@ def raster(h,L,F,tee,pin,s,w,hh,tx,ty,seed,ss=8):
   a=X(*pin[:2]);p=(int(a[0]/ss),int(a[1]/ss))
   def dot(x,y,c):
     if 0<=x<w and 0<=y<hh:o[x,y]=tuple(int(PAL[c][i:i+2],16) for i in(1,3,5))
-  for i in range(3):dot(p[0],p[1]-i,'pole')
-  dot(p[0]+1,p[1]-2,'flag');dot(p[0]+1,p[1]-1,'flag') if s<5 else None
+  if s<4:
+    for i in range(5):dot(p[0],p[1]-i,'pole')
+    for i in(3,4):
+      for j in(1,2):dot(p[0]+j,p[1]-i,'flag')
+    p=(p[0],p[1])
+  for i in range(0 if s<4 else 3):dot(p[0],p[1]-i,'pole')
+  s>=4 and dot(p[0]+1,p[1]-2,'flag');dot(p[0]+1,p[1]-1,'flag') if 4<=s<5 else None
   tw=[(x,y) for y in range(hh) for x in range(w) if G[y][x]=='water'];R.shuffle(tw)
   return out,p,lambda q:tuple(v/ss for v in X(*q)),tw,G
 def build(i):
-  t=H[i];h=dict(key=t[0],pts=t[6]);F,L=layers(t)
+  t=H[i];h=dict(key=t[0],pts=t[6],par=t[4]);F,L=layers(t)
   tee=snap(F,'tee',t[6][0],12)[:2];g=snap(F,'green',t[6][-1],25);pin=g[:2]
   if t[0]=='standrews':pin=(-196,-32)
   if t[0] in('standrews','harbour','carnoustie'):tee=t[6][0]
   pts=[tee]+t[6][1:-1]+[pin];ln=sum(math.dist(a,b) for a,b in zip(pts,pts[1:]))
   ux,uy=rot(tee,pin);D_=math.dist(tee,pin)
   if t[0]=='scottsdale':
-    hull=LineString([tee,pin]).buffer(42);h['extra']=[('crowd',hull.buffer(16).difference(hull))]
+    hull=LineString([tee,pin]).buffer(25);h['extra']=[('crowd',hull.buffer(16).difference(hull))]
   if t[0]=='portrush':
     r=(uy,-ux);P=lambda a,b:(tee[0]+ux*a+r[0]*b,tee[1]+uy*a+r[1]*b)
     rr=random.Random(4);e=[(a,b+rr.uniform(-5,5)) for a,b in((30,30),(60,16),(90,20),(120,9),(150,13),(180,15),(205,20),(225,30),(245,46))]
     h['extra']=[('chasm',Polygon([P(*q) for q in e]+[P(262,95),P(20,95)])),('chasm2',Polygon([P(a,b+14) for a,b in e[1:]]+[P(240,95),P(45,95)]))]
   res={}
   s0=D_/21
-  if t[4]==3 and s0<=7.2:views=[('hole',max(s0,4.6),24,32,None)]
-  else:views=[('hole',{'oakmont':3.75}.get(t[0],6.5),None,None,None)]
-  if t[4]>3:views.append(('map',None,24,32,None))
+  if t[4]==3:
+    gr=min((g for r,g in F if r['cls']=='green'),key=lambda g:g.distance(Point(pin)))
+    size=max(gr.minimum_rotated_rectangle.length/4,1)   # yards across, averaged
+    views=[('hole',min(3.6,max(2.4,size/10)),None,None,None),('map',max(s0,4.6),24,32,None)]
+  else:views=[('hole',{'oakmont':3.75}.get(t[0],6.5),None,None,None),('map',None,24,32,None)]
   loc=[((a-tee[0])*uy-(b-tee[1])*ux,(a-tee[0])*ux+(b-tee[1])*uy) for a,b in pts]
   for n,s,w,hh,_ in views:
     xs=[a for a,b in loc];
-    if n=='map':s=max(D_/23,(max(xs)-min(xs))/15)
+    if n=='map' and s is None:s=max(D_/23,(max(xs)-min(xs))/15)
     if w is None:
-      lo,hi=min(xs)/s-13,max(xs)/s+13;w=max(24,math.ceil(hi-lo));hh=math.ceil(D_/s)+12;tx=-lo;ty=hh-4
+      lo,hi=min(xs)/s-13,max(xs)/s+13;w=max(24,math.ceil(hi-lo));hh=math.ceil(D_/s)+(22 if t[4]==3 else 12);tx=-lo;ty=hh-4
     else:
       tx=12-(max(xs)+min(xs))/2/s;ty=28-max(0,(21-D_/s)/2) if n=='hole' else 28
     im,p,f,tw,G=raster(h,L,F,tee,pin,s,w,hh,tx,ty,i)
